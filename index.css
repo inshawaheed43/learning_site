@@ -1,0 +1,460 @@
+body {
+  margin: 0%;
+  padding: 0%;
+  color: #FAF1EB;
+}
+
+/* for navbar */
+
+
+header {
+  background-color: #967B6C;
+  width: 100%;
+  height: 400px;
+
+}
+
+.hdr-p a {
+  font-size: 120px;
+  font-family: 'fantasy';
+  color: #FAF1EB;
+  text-align: right;
+  float: left;
+  text-decoration: none;
+  text-shadow: 25px 25px 20px #302D2D;
+
+  padding: 105px 0px 80px 110px;
+}
+
+
+
+.hdr-p a:hover {
+  list-style: none;
+  text-decoration: none;
+  font-family: 'playfair display';
+}
+
+header p a:hover {
+  color: #302D2D;
+  text-decoration: none;
+
+}
+
+.ulnvbr li {
+
+  font-size: 70px;
+  list-style: none;
+  color: #FAF1EB;
+  text-decoration: none;
+  font-family: 'raleway';
+
+
+}
+
+.ulnvbr li a {
+  color: #FAF1EB;
+  float: right;
+  margin: 6% 9% 9% 0%;
+  text-decoration: none;
+  text-shadow: 15px 15px 15px #302D2D;
+
+
+}
+
+
+.ulnvbr li a:hover {
+  color: #302D2D;
+  /* text-shadow: 15% 15% 15% #302D2D; */
+  text-decoration: none;
+}
+
+
+.nvbrele1 {
+
+  margin: 2% 0% 1% 0%
+}
+
+/* //for footer */
+.boxcon {
+  width: 100%;
+  height: 900px;
+  background-color: #967B6C;
+  color: #FAF1EB;
+
+}
+
+
+.ftr-abt {
+  padding: 30% 3% 20% 2%;
+
+
+}
+
+.ftr-abt ul li {
+  font-size: 40px;
+  color: #FAF1EB;
+  text-decoration: none;
+  font-family: 'oxygen';
+  list-style: none;
+
+}
+
+.ftr-abt ul a {
+  list-style: none;
+  color: #FAF1EB;
+  text-decoration: none;
+
+}
+
+.ftr-abt ul li a:hover {
+  color: #302D2D;
+  text-decoration: underline;
+
+}
+
+.ftr-li {
+  padding-bottom: 2%;
+}
+
+.ftr-hd1 {
+
+  font-size: 90px;
+  font-family: 'pt sans';
+  text-shadow: 7px 7px 20px #302D2D;
+  margin-left: 19px;
+}
+
+.ftr-hd2 {
+  font-size: 90px;
+  font-family: 'pt sans';
+  text-shadow: 7px 7px 20px #302D2D;
+  margin-left: 19px;
+
+}
+
+.ftrp1 {
+  font-size: 40px;
+  font-family: 'oxygen';
+}
+
+.ftr-about {
+  margin: 30% 3% 2% 0%;
+}
+
+.conhead {
+
+  color: #FAF1EB;
+  font-size: 90px;
+  margin-top: 8%;
+  padding-top: 2%;
+  font-family: 'pt sans';
+
+
+}
+
+.conh-2 {
+
+  color: #FAF1EB;
+  font-size: 80px;
+
+  font-family: 'raleway';
+
+
+
+}
+
+.conp {
+  font-size: 60px;
+  margin-top: 3%;
+  color: #FAF1EB;
+  /* text-align: center; */
+  font-family: 'raleway';
+
+}
+
+.ftr-con {
+  text-align: center;
+  text-shadow: 8px 8px 15px #302D2D;
+  margin-top: 15%;
+  margin-right: 30%;
+}
+
+.img1 {
+  margin: auto;
+}
+
+#img-1 {
+  border-radius: 4%;
+  border: 2pxsolid #967B6C;
+  padding-left: 2%;
+}
+
+#img-2 {
+  border-radius: 4%;
+  border: 2pxsolid #967B6C;
+}
+
+.container-fluid {
+  margin: auto;
+}
+
+.para1 {
+  text-align: left;
+  font-size: 90px;
+  /* padding-left:210px ; */
+  color: #302D2D;
+  font-family: 'raleway';
+  text-shadow: 9px 9px 23px #302D2D;
+
+}
+
+.introhead {
+  font-size: 190px;
+  /* padding-left: 190px; */
+  text-align: left;
+  /* padding-right:200px; */
+  color: #302D2D;
+  font-family: 'playfair display';
+
+}
+
+.intropara2 {
+  font-size: 50px;
+  /* padding-left: 190px; */
+  text-align: left;
+  /* padding-right:200px; */
+  color: #302D2D;
+  padding-top: 4%;
+  font-family: 'oxygen';
+
+}
+
+
+.serbtn {
+
+  font-size: 60px;
+  border: 2px solid #302D2D;
+  border-radius: 50px;
+  float: left;
+  background-color: #967B6C;
+  color: #FAF1EB;
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-top: 1%;
+  text-decoration: none;
+  padding-bottom: 1%;
+  font-family: 'pt sans';
+}
+
+.pi-btn p a:hover {
+  text-decoration: none;
+  color: #FAF1EB;
+  background-color: #302D2D;
+}
+
+.intropara {
+  padding-left: 200px;
+  padding-right: 8%;
+  /* padding-top: 4%; */
+
+  padding-bottom: 4%;
+}
+
+.para2 {
+  /* padding-left: 200px; */
+  padding-right: 8%;
+  font-size: 90px;
+  color: #302D2D;
+  text-align: left;
+  font-family: 'raleway';
+  text-shadow: 9px 9px 23px #302D2D;
+
+}
+
+.introhead1 {
+  font-size: 190px;
+  /* padding-left: 190px; */
+  text-align: left;
+  padding-right: 200px;
+  color: #302D2D;
+  font-family: 'playfair display';
+
+
+}
+
+.intropara1 {
+  font-size: 50px;
+  /* padding-left: 190px; */
+  text-align: left;
+  padding-right: 200px;
+  color: #302D2D;
+  padding-top: 4%;
+  font-family: 'oxygen';
+
+}
+
+#btn1 {
+  font-size: 55px;
+  border: 2px solid #302D2D;
+  border-radius: 50px;
+  float: left;
+  background-color: #967B6C;
+  color: #FAF1EB;
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-top: 1%;
+
+  padding-bottom: 1%;
+  margin-left: 8%;
+
+
+}
+
+#btn1 a {
+  list-style: none;
+  text-decoration: none;
+  color: #FAF1EB;
+}
+
+.paragraph {
+  padding-bottom: 8%;
+  padding-left: 190px;
+}
+
+.milogo {
+  font-size: 120px;
+
+  color: #FAF1EB;
+  text-align: center;
+  padding-top: 70px;
+  font-family: 'playfair display';
+  text-shadow: 9px 9px 23px #302D2D;
+
+}
+
+.mislogan {
+  color: #FAF1EB;
+  text-align: center;
+  font-size: 70px;
+  font-family: 'playfair display';
+  text-shadow: 9px 9px 23px #302D2D;
+
+
+
+}
+
+nav {
+
+  background-color: #967B6C;
+  width: 100%;
+  height: 400px;
+  align-items: center;
+
+
+}
+
+
+.serhead {
+  font-size: 90px;
+  font-family: 'Quicksand';
+  text-align: center;
+  color: #302D2D;
+  text-shadow: 9px 9px 23px #302D2D;
+
+}
+
+.serhead1 {
+  font-size: 90px;
+  font-family: 'Quicksand';
+  text-align: center;
+  /* align-items: center; */
+  color: #302D2D;
+  margin-top: 5%;
+}
+
+.serpara {
+  font-size: 50px;
+  color: #302D2D;
+  text-align: center;
+  padding: 60px 120px 0px 120px;
+
+  font-family: 'oxygen';
+
+
+}
+
+#serbtn {
+  font-size: 55px;
+  border-radius: 50px;
+  background-color: #967B6C;
+  color: #FAF1EB;
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-top: 1%;
+  margin-left: 35%;
+  padding-bottom: 1%;
+  margin-bottom: 5%;
+
+}
+
+#serbtn a {
+  list-style: none;
+  text-decoration: none;
+
+  color: #FAF1EB
+}
+
+#service {
+  border: 2px solid #967B6C;
+  border-radius: 30px;
+  margin: 0px 50px 0px 50px;
+}
+
+.bor {
+
+  margin: 3% 4% 1% 4%;
+  border-radius: 40px;
+  padding-top: 4%;
+  box-shadow: 25px 25px 25px #967B6C;
+  
+}
+
+.ftr-fol {
+  align-items: center;
+  justify-content: center;
+  margin: 8% 4% 4% 4%;
+  display: flow-root;
+  padding-left: 20%;
+}
+
+.folhead {
+  font-size: 90px;
+  /* font-family: 'raleway'; */
+  font-family: 'pt sans';
+  text-shadow: 8px 8px 15px #302D2D;
+  text-align: center;
+  color: #FAF1EB;
+  margin-top: 8%;
+  padding-top: 2%;
+
+}
+
+.folhead2 {
+  float: left;
+  padding: 4% 4% 4% 4%;
+  align-items: center;
+
+}
+
+.folhead1 {
+  margin-left: 20%;
+}
+
+.follink {
+  color: #FAF1EB;
+
+}
+
+.follink:hover {
+  color: #302D2D;
+}

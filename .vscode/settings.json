@@ -1,0 +1,13 @@
+{
+    "liveServer.settings.port": 5502,
+    "editor.fontSize": 20,
+    "editor.renderWhitespace": "none",
+    "debug.console.fontSize": 20,
+    "terminal.integrated.confirmOnKill": "editor",
+    "terminal.integrated.fastScrollSensitivity": 10,
+    "terminal.integrated.environmentChangesRelaunch": false,
+    "explorer.sortOrder": "modified",
+    "workbench.settings.openDefaultSettings": true,
+    "workbench.settings.settingsSearchTocBehavior": "filter",
+    "explorer.enableDragAndDrop": true
+}
